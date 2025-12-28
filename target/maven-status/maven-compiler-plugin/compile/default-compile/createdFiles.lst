@@ -1,0 +1,10 @@
+com\acme\cxf\SecureServer.class
+com\acme\cxf\model\Person.class
+com\acme\cxf\security\UTPasswordCallback.class
+com\acme\cxf\api\HelloService.class
+com\acme\cxf\security\CryptoPasswordCallback.class
+com\acme\cxf\client\ClientDemo.class
+com\acme\cxf\SecureServerAdvanced.class
+com\acme\cxf\impl\HelloServiceImpl.class
+com\acme\cxf\Server.class
+com\acme\cxf\client\SecureClientAdvanced.class
